@@ -15,4 +15,8 @@ ls backup/
 
 the `!` is called the Shebang line.
 
+`chmod +x backup_txt.sh`
+
+Would give execute permission to everyone.
+
 
