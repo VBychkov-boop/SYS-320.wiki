@@ -15,3 +15,10 @@ echo "You entered $script_path"
 
 
 
+Prompt a user to enter 2 numbers, and the output of two numbers
+
+<img width="755" height="217" alt="image" src="https://github.com/user-attachments/assets/39b71958-202a-49ad-a23d-71ed9ebe336b" />
+
+
+
+
